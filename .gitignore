@@ -1,0 +1,15 @@
+# Visual Studio
+.vs/
+x64/
+/ASSIGNMENT-IV/
+*.vcxproj.user
+
+# Build output of the README commands
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.idb
+/inventory
+/tests
+/report.json

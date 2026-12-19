@@ -1,0 +1,4 @@
+event_id,op,sku,from,to,qty
+E01,RECEIVE,SCOPE,,LAB_A,6
+E02,MOVE,SCOPE,LAB_A,LAB_B,4
+E02,MOVE,SCOPE,LAB_A,LAB_B,3

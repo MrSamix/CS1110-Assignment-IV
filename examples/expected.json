@@ -1,0 +1,10 @@
+{
+  "applied": 4,
+  "duplicates": 1,
+  "total_units": 5,
+  "stock": [
+    {"warehouse": "LAB_A", "sku": "METER", "qty": 2},
+    {"warehouse": "LAB_A", "sku": "SCOPE", "qty": 2},
+    {"warehouse": "LAB_B", "sku": "SCOPE", "qty": 1}
+  ]
+}
